@@ -1,0 +1,19 @@
+{
+  "Sources": {
+    "CollegeOfWinterholdImmersive.esp": "92d68acfa659b3a31bc143402d89036bfca3168887d1c9bb1bb3bd8d4a24fc5b"
+  },
+  "Archives": {
+    "CollegeOfWinterholdImmersive.bsa": "cb1ba47eb598ce5b1acebb75a1d664e01ee2efe66c84bca0969359e7886725f7",
+    "CollegeOfWinterholdImmersive - Textures.bsa": "99fed5d5f184ef8316a75406d1dd8d6f0f2a2118f647f600388d482df39349c7"
+  },
+  "Assets": {
+    "meshes/actors/character/facegendata/facegeom/skyrim.esm/0001c194.nif": "6703c747be1373fa26532fc47b1786422a08e317e23f87f3c560080db1d9a2be",
+    "textures/actors/character/facegendata/facetint/skyrim.esm/0001c194.dds": "29c77a86e8b73e612b3e22a7aba0943bf1418f4cf1b4d5c1260e7d103bbe241f",
+    "meshes/actors/character/facegendata/facegeom/skyrim.esm/0001c197.nif": "6855ba0247b7c5c1d50f1ee11a46de4849a295e79dbb02c0819fa5b832e5d950",
+    "textures/actors/character/facegendata/facetint/skyrim.esm/0001c197.dds": "cfa149b403b7398cc4075b4e9d8ba0abb9693ac0674134841df2e0c304b42262",
+    "meshes/actors/character/facegendata/facegeom/skyrim.esm/0001c19a.nif": "112f70188b303c077df62808e7fb14ef9c4d2651f44a5646d7f79d61dc807ff7",
+    "textures/actors/character/facegendata/facetint/skyrim.esm/0001c19a.dds": "6d80b7a006cab7bb914b6397837bd54458fad69c50100624098779a274d82e4b",
+    "meshes/actors/character/facegendata/facegeom/skyrim.esm/0001c19b.nif": "0533bbabe25d77776c74151c1ce46ed323a2e3028dc4756fedfe3832f76a4ec2",
+    "textures/actors/character/facegendata/facetint/skyrim.esm/0001c19b.dds": "3e89a27565252afc3b1031266eb32089ab90225e0f87b0f219a4fb87af358061"
+  }
+}
