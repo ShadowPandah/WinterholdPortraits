@@ -36,3 +36,10 @@ dotnet run --project CollegeFaces -c Release --no-build -- --audit "CollegeFiles
 ```
 
 Exit code 0 means the requested checks passed. Code 1 means the inputs or a comparison failed. Code 2 means the command needs correcting. Use SSEEdit to confirm which plugin wins and your mod manager to check file conflicts. The audit cannot tell which files Skyrim actually renders.
+
+## Contributors
+
+- [ShadowPandah](https://github.com/ShadowPandah) chose the compatibility goals and maintains this project.
+- [OpenAI Codex](https://github.com/codex) contributed the AI-generated audit code, documentation and checks.
+
+The linked mods and upstream tools belong to their respective authors.
