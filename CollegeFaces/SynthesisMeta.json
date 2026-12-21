@@ -1,0 +1,9 @@
+{
+  "Nickname": "Winterhold Portraits",
+  "Visibility": "Exclude",
+  "OneLineDescription": "Check four Immersive College of Winterhold faces in your own patch.",
+  "LongDescription": "Read-only command-line tool. Optionally compares loose FaceGen files to the original archives. AI-generated. No output plugin.",
+  "TargetedReleases": [
+    "SkyrimSE"
+  ]
+}
